@@ -1,0 +1,539 @@
+{
+ "d": [
+  [
+   "Pelanggaran Ringan",
+   "1",
+   [
+    [
+     "Provoke at LEO",
+     "Memprovokasi petugas penegak hukum",
+     "M",
+     6
+    ],
+    [
+     "Insult at LEO",
+     "Menghina petugas penegak hukum",
+     "M",
+     6
+    ],
+    [
+     "Traffic Violations (Major)",
+     "Pelanggaran lalu lintas berat",
+     "M",
+     6
+    ],
+    [
+     "Vandalism (Minor)",
+     "Perusakan properti ringan",
+     "M",
+     6
+    ],
+    [
+     "Theft (Petty)",
+     "Pencurian barang bernilai rendah",
+     "M",
+     6
+    ],
+    [
+     "Loitering",
+     "Berkeliaran tanpa tujuan di area terlarang",
+     "M",
+     6
+    ],
+    [
+     "Evading LEO (Low Speed)",
+     "Melarikan diri dari petugas, kecepatan rendah",
+     "M",
+     6
+    ]
+   ]
+  ],
+  [
+   "Pelanggaran Publik & Ketertiban",
+   "1",
+   [
+    [
+     "Public Urination",
+     "Buang air kecil di tempat umum",
+     "M",
+     10
+    ],
+    [
+     "Disturbing the Peace",
+     "Mengganggu ketentraman umum",
+     "M",
+     15
+    ],
+    [
+     "Trespassing",
+     "Memasuki properti pribadi tanpa izin",
+     "M",
+     10
+    ]
+   ]
+  ],
+  [
+   "Penyerangan & Kekerasan",
+   "2–5",
+   [
+    [
+     "Assault",
+     "Upaya kekerasan fisik atau ancaman",
+     "M",
+     30
+    ],
+    [
+     "Simple Battery",
+     "Kekerasan fisik melawan hukum terhadap orang lain",
+     "M",
+     25
+    ],
+    [
+     "Battery on a Peace Officer",
+     "Kekerasan fisik terhadap petugas saat bertugas",
+     "F",
+     55
+    ],
+    [
+     "Assault with a Deadly Weapon",
+     "Penyerangan menggunakan senjata mematikan",
+     "F",
+     60
+    ]
+   ]
+  ],
+  [
+   "Pencurian & Properti",
+   "1–6",
+   [
+    [
+     "Arson",
+     "Membakar properti dengan sengaja dan melawan hukum",
+     "F",
+     70
+    ],
+    [
+     "Burglary",
+     "Memasuki struktur dengan niat mencuri",
+     "F",
+     60
+    ],
+    [
+     "Shoplifting",
+     "Mencuri barang dari toko komersial",
+     "M",
+     25
+    ],
+    [
+     "Grand Theft Auto",
+     "Mencuri kendaraan bermotor bernilai tinggi",
+     "F",
+     65
+    ],
+    [
+     "Petty Theft",
+     "Pencurian properti bernilai rendah",
+     "M",
+     25
+    ]
+   ]
+  ],
+  [
+   "Vandalisme & Kerusakan Properti",
+   "1–4",
+   [
+    [
+     "Vandalism of Private Property",
+     "Merusak properti pribadi orang lain",
+     "M",
+     25
+    ],
+    [
+     "Vandalism of Government Property",
+     "Merusak properti atau fasilitas pemerintah",
+     "F",
+     45
+    ]
+   ]
+  ],
+  [
+   "Penipuan & Pemalsuan",
+   "3–5",
+   [
+    [
+     "Fraud",
+     "Penipuan untuk mendapatkan keuntungan finansial",
+     "F",
+     50
+    ],
+    [
+     "Forgery",
+     "Memalsukan dokumen atau tanda tangan",
+     "F",
+     45
+    ],
+    [
+     "Embezzlement",
+     "Penggelapan dana yang dipercayakan",
+     "F",
+     55
+    ]
+   ]
+  ],
+  [
+   "Narkotika & Senjata",
+   "4–8",
+   [
+    [
+     "Possession of Controlled Substance",
+     "Memiliki narkotika tanpa izin yang sah",
+     "F",
+     50
+    ],
+    [
+     "Drug Trafficking",
+     "Mengedarkan atau menjual narkotika secara ilegal",
+     "F",
+     80
+    ],
+    [
+     "Illegal Weapons Possession",
+     "Memiliki senjata berbahaya tanpa izin",
+     "F",
+     55
+    ]
+   ]
+  ],
+  [
+   "Pelanggaran Lalu Lintas",
+   "2–3",
+   [
+    [
+     "Reckless Driving",
+     "Mengemudi ceroboh dan membahayakan publik",
+     "M",
+     35
+    ],
+    [
+     "Street Racing",
+     "Berpartisipasi dalam balap liar di jalan umum",
+     "M",
+     25
+    ],
+    [
+     "Hit and Run",
+     "Meninggalkan tempat kecelakaan tanpa melapor",
+     "M",
+     30
+    ]
+   ]
+  ],
+  [
+   "Pelanggaran Ringan–Sedang",
+   "2–3",
+   [
+    [
+     "Possession of Stolen Goods",
+     "Kepemilikan barang curian",
+     "M",
+     9
+    ],
+    [
+     "Resisting Arrest",
+     "Melawan saat ditangkap petugas",
+     "M",
+     9
+    ],
+    [
+     "Reckless Driving",
+     "Mengemudi sembrono dan membahayakan",
+     "M",
+     9
+    ],
+    [
+     "Public Disturbance",
+     "Mengganggu ketertiban umum",
+     "M",
+     9
+    ],
+    [
+     "Vandalism (Major)",
+     "Perusakan properti berat",
+     "M",
+     9
+    ],
+    [
+     "Illegal Street Racing",
+     "Balap liar di jalan umum",
+     "M",
+     9
+    ],
+    [
+     "Theft (Grand)",
+     "Pencurian barang bernilai tinggi",
+     "M",
+     19
+    ],
+    [
+     "Drug Paraphernalia",
+     "Kepemilikan alat penggunaan narkotika",
+     "M",
+     19
+    ],
+    [
+     "Obstruction of Justice",
+     "Menghalangi proses hukum atau penyelidikan",
+     "M",
+     19
+    ],
+    [
+     "Evading LEO (High Speed)",
+     "Melarikan diri dari petugas, kecepatan tinggi",
+     "M",
+     19
+    ],
+    [
+     "Bribery",
+     "Menyuap pejabat atau petugas",
+     "M",
+     19
+    ],
+    [
+     "Assault (Simple)",
+     "Penyerangan sederhana tanpa senjata",
+     "M",
+     19
+    ]
+   ]
+  ],
+  [
+   "Kejahatan Medium",
+   "4–5",
+   [
+    [
+     "Auto Theft (Regular)",
+     "Pencurian kendaraan biasa",
+     "F",
+     15
+    ],
+    [
+     "Burglary",
+     "Pembongkaran atau pencurian dari bangunan",
+     "F",
+     15
+    ],
+    [
+     "Fraud / Identity Theft",
+     "Penipuan atau pencurian identitas",
+     "F",
+     15
+    ],
+    [
+     "Illegal Firearm Possession",
+     "Kepemilikan senjata api ilegal",
+     "F",
+     15
+    ],
+    [
+     "Drug Possession (Minor)",
+     "Kepemilikan narkotika dalam jumlah kecil",
+     "F",
+     15
+    ],
+    [
+     "Carjacking",
+     "Pembajakan kendaraan dengan kekerasan",
+     "F",
+     15
+    ],
+    [
+     "Money Laundering",
+     "Pencucian uang hasil kejahatan",
+     "F",
+     13
+    ],
+    [
+     "Breaking and Entering",
+     "Memaksa masuk ke properti tanpa izin",
+     "F",
+     13
+    ],
+    [
+     "Discharge of Firearm",
+     "Menembakkan senjata api di tempat umum",
+     "F",
+     13
+    ],
+    [
+     "Illegal Weapon Trade",
+     "Perdagangan senjata ilegal",
+     "F",
+     13
+    ],
+    [
+     "Drug Possession (Major)",
+     "Kepemilikan narkotika dalam jumlah besar",
+     "F",
+     13
+    ],
+    [
+     "Assault with Deadly Weapon",
+     "Penyerangan menggunakan senjata mematikan",
+     "F",
+     13
+    ]
+   ]
+  ],
+  [
+   "Kejahatan Berat",
+   "6–10",
+   [
+    [
+     "Kidnapping",
+     "Menahan atau memindahkan seseorang secara paksa",
+     "F",
+     90
+    ],
+    [
+     "Armed Robbery",
+     "Perampokan menggunakan senjata",
+     "F",
+     85
+    ],
+    [
+     "Manslaughter",
+     "Pembunuhan tidak disengaja",
+     "F",
+     95
+    ],
+    [
+     "Extortion / Blackmail",
+     "Pemerasan atau ancaman demi keuntungan",
+     "F",
+     21
+    ],
+    [
+     "Drug Distribution (Minor)",
+     "Pengedaran narkotika dalam jumlah kecil",
+     "F",
+     21
+    ],
+    [
+     "Grand Theft Auto",
+     "Pencurian kendaraan bermotor",
+     "F",
+     21
+    ],
+    [
+     "Robbery (Unarmed)",
+     "Perampokan tanpa senjata",
+     "F",
+     21
+    ],
+    [
+     "Gang Violence",
+     "Kekerasan oleh atau untuk geng",
+     "F",
+     21
+    ],
+    [
+     "Home Invasion",
+     "Penyerbuan rumah dengan kekerasan",
+     "F",
+     24
+    ],
+    [
+     "Aggravated Assault",
+     "Penyerangan berat yang menyebabkan cedera serius",
+     "F",
+     24
+    ],
+    [
+     "Murder (2nd Degree)",
+     "Pembunuhan tanpa perencanaan sebelumnya",
+     "F",
+     24
+    ],
+    [
+     "Terroristic Threats",
+     "Mengancam dengan tindakan terorisme",
+     "F",
+     24
+    ],
+    [
+     "Gang Leadership",
+     "Memimpin aktivitas geng kriminal",
+     "F",
+     24
+    ],
+    [
+     "Human Trafficking",
+     "Perdagangan manusia untuk eksploitasi",
+     "F",
+     30
+    ],
+    [
+     "Armed Robbery (Store)",
+     "Perampokan toko dengan senjata",
+     "F",
+     27
+    ],
+    [
+     "Armed Robbery (Bank)",
+     "Perampokan bank dengan senjata",
+     "F",
+     30
+    ],
+    [
+     "Arson",
+     "Membakar properti atau bangunan secara sengaja",
+     "F",
+     30
+    ],
+    [
+     "Drug Distribution (Major)",
+     "Pengedaran narkotika dalam jumlah besar",
+     "F",
+     30
+    ],
+    [
+     "Drug Manufacturing",
+     "Memproduksi narkotika ilegal",
+     "F",
+     30
+    ],
+    [
+     "Terrorism",
+     "Tindakan terorisme untuk menimbulkan ketakutan",
+     "F",
+     33
+    ],
+    [
+     "Drive-by Shooting",
+     "Menembak dari kendaraan bergerak",
+     "F",
+     33
+    ],
+    [
+     "Attack at LEO",
+     "Menyerang petugas penegak hukum",
+     "F",
+     33
+    ],
+    [
+     "Attempted Murder",
+     "Percobaan pembunuhan terhadap orang lain",
+     "F",
+     33
+    ],
+    [
+     "Murder (1st Degree)",
+     "Pembunuhan disengaja dan terencana",
+     "F",
+     36
+    ]
+   ]
+  ]
+ ],
+ "h": null
+}

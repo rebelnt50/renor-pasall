@@ -1,0 +1,7 @@
+{
+  "name": "renor-pasal",
+  "version": "1.0.0",
+  "description": "Renor Pasal - daftar pasal dengan peran Owner, Admin, Tamu",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

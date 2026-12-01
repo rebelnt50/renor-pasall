@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Renor Pasal</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eceee8;--card:#f8f9f5;--ink:#1c241f;--mute:#5b665f;--line:#c9cfc4;--f:#9b2c2c;--m:#7a5d0e;--acc:#1f4d3a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141a16;--card:#1b231e;--ink:#e6ebe3;--mute:#98a59b;--line:#33403a;--f:#e57a7a;--m:#d9b44a;--acc:#7fc4a1}}
+:root[data-theme="dark"]{--bg:#141a16;--card:#1b231e;--ink:#e6ebe3;--mute:#98a59b;--line:#33403a;--f:#e57a7a;--m:#d9b44a;--acc:#7fc4a1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Spectral,Georgia,serif}
+main{max-width:860px;margin:0 auto;padding:40px 16px 64px}
+header{text-align:center;margin-bottom:28px}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.1;margin:0 0 8px;font-weight:800}
+header p{margin:4px 0;color:var(--mute)}
+.legend{display:flex;gap:18px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.legend span{display:flex;align-items:center;gap:8px}
+.t{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-weight:800;font-size:13px;color:#fff}
+.t.F{background:var(--f)}.t.M{background:var(--m)}
+@media (prefers-color-scheme:dark){.t{color:#111}}
+details{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.no{font-weight:800;font-size:22px;min-width:92px}
+.ti{flex:1}.ti b{display:block;font-size:18px}.ti small{color:var(--mute)}
+.pt{font-size:14px;color:var(--mute);white-space:nowrap}
+summary::after{content:"▾";transition:transform .2s}
+details[open] summary::after{transform:rotate(180deg)}
+.w{overflow-x:auto;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15.5px}
+th,td{text-align:left;padding:9px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:14px}
+td:first-child{font-weight:800;color:var(--acc);white-space:nowrap}
+td:nth-child(3){text-align:center}td:last-child{white-space:nowrap}
+footer{text-align:center;color:var(--mute);margin-top:28px;font-size:15px}
+.b{font:inherit;font-size:14px;padding:3px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:5px;cursor:pointer}.b.p{background:var(--acc);color:var(--bg);border-color:var(--acc)}.ad{padding:10px 14px}#list>.b{margin-top:4px}#msg{min-height:1.5em}#q{display:block;width:100%;max-width:420px;margin:18px auto 0;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}#nr{text-align:center;color:var(--mute)}#mb{position:fixed;top:0;right:0;margin:calc(10px + env(safe-area-inset-top,0px)) 12px 0 0;z-index:5;font-size:18px;padding:4px 10px}.rw{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:6px 0;flex-wrap:wrap}dialog h4{margin:16px 0 4px}
+dialog{border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);width:min(440px,92vw);font:inherit}dialog::backdrop{background:#0008}dialog h3{margin:0}dialog label{display:block;margin:10px 0}dialog input,dialog select{display:block;width:100%;font:inherit;padding:6px;margin-top:4px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:5px}.bt{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script></head><body><main>
+<header><h1 id="h0">Renor Pasal</h1>
+<p id="h1">Kitab Undang-Undang Hukum Pidana</p>
+<p id="h2">Ditetapkan • Berlaku Untuk Semua Warga Rizz City</p>
+<p id="hb"></p><div class="legend"><span><i class="t F">F</i><span id="g0">Felony — Kejahatan Berat</span></span><span><i class="t M">M</i><span id="g1">Misdemeanor — Pelanggaran</span></span></div><input id="q" type="search" placeholder="Cari pasal, kejahatan, atau keterangan…" aria-label="Cari"></header>
+<div id="list"></div>
+<p id="nr" hidden>Tidak ada hasil.</p>
+<footer>Contoh penulisan: Pasal 1 ayat B ditulis <b>1.B</b>.<br>Seluruh pasal dalam dokumen ini berlaku penuh dan mengikat secara hukum.</footer>
+</main>
+<script>
+let D=[];
+const L=i=>i<26?String.fromCharCode(65+i):L(Math.floor(i/26)-1)+L(i%26);
+let A=false,O=false,CE=false,U=null,my=null,R={m:{}},DB=null,rref=null,ref=null,href=null,H=['Renor Pasal','Kitab Undang-Undang Hukum Pidana','Ditetapkan • Berlaku Untuk Semua Warga Rizz City','Felony — Kejahatan Berat','Misdemeanor — Pelanggaran'];
+const cd=(p,x,i)=>x[4]||p+'.'+L(i);
+let Q='',pq='';
+const hit=(c,x,i,p)=>!Q||('pasal '+p+' '+c[0]+' '+cd(p,x,i)+' '+x.slice(0,4).join(' ')).toLowerCase().includes(Q);
+const pv=(c,p)=>!Q||('pasal '+p+' '+c[0]+' '+c[1]).toLowerCase().includes(Q)||c[2].some((x,i)=>hit(c,x,i,p));
+const hd=()=>{H.slice(0,3).forEach((v,i)=>document.getElementById('h'+i).textContent=v);document.getElementById('g0').textContent=H[3];document.getElementById('g1').textContent=H[4];document.getElementById('hb').innerHTML=(A?'<span>Peran: '+(O?'Owner':'Admin')+'</span> ':'')+(O?'<button class="b" data-a="eh">Ubah judul</button>':'')};
+function render(){hd();Q=document.getElementById('q').value.trim().toLowerCase();const open=[...document.querySelectorAll('details')].map(d=>d.open);
+document.getElementById('list').innerHTML=D.map((c,n)=>{
+const r=c[2],p=c[3]||n+1;
+if(!pv(c,p))return '';return `<details${Q?' open':''}><summary><span class="no">Pasal ${p}</span><span class="ti"><b>${c[0]}</b><small>${r.length?`${cd(p,r[0],0)} – ${cd(p,r[r.length-1],r.length-1)}`:'Belum ada ayat'}</small></span><span class="pt">Poin: ${c[1]}</span>${A?`<button class="b" data-a="ep" data-n="${n}">Ubah</button>`:''}</summary><div class="w"><table><thead><tr><th>Pasal</th><th>Kejahatan</th><th>Keterangan</th><th>Tipe</th><th>Penjara</th>${A?'<th></th>':''}</tr></thead><tbody>${r.map((x,i)=>!hit(c,x,i,p)?'':`<tr><td>${cd(p,x,i)}</td><td>${x[0]}</td><td>${x[1]}</td><td><i class="t ${x[2]=='F'?'F':'M'}">${x[2]=='F'?'F':'M'}</i></td><td>${typeof x[3]=='number'?x[3]+' bln':x[3]}</td>${A?`<td><button class="b" data-a="ea" data-n="${n}" data-i="${i}">Ubah</button></td>`:''}</tr>`).join('')}</tbody></table></div>${A?`<div class="ad"><button class="b" data-a="na" data-n="${n}">+ Tambah ayat</button></div>`:''}</details>`}).join('')+(A?'<button class="b" data-a="np">+ Tambah pasal</button>':'');
+if(!Q&&!pq)open.forEach((o,i)=>{const d=document.querySelectorAll('details')[i];if(d)d.open=o});pq=Q;document.getElementById('nr').hidden=!Q||!!document.querySelector('details')}
+const ls=document.getElementById('list');
+document.querySelector('footer').insertAdjacentHTML('beforeend','<p id="msg"></p>');
+document.body.insertAdjacentHTML('beforeend','<dialog id="dlg"><form method="dialog" id="fm"></form></dialog>');
+const dlg=document.getElementById('dlg'),fm=document.getElementById('fm');
+function ask(t,fs,v,ok,del){
+fm.innerHTML='<h3></h3>'+fs.map(f=>'<label>'+f[1]+(f[2]=='k'?'<select name="'+f[0]+'"><option>F</option><option>M</option></select>':'<input name="'+f[0]+'"'+(f[2]=='n'?' type="number" min="0"':'')+' required>')+'</label>').join('')+'<div class="bt"><button class="b" value="x" formnovalidate>Batal</button>'+(del?'<button type="button" class="b" id="dl">Hapus</button>':'')+'<button class="b p" value="ok">Simpan</button></div>';
+fm.querySelector('h3').textContent=t;
+fs.forEach(f=>fm.elements[f[0]].value=v[f[0]]??'');
+fm.onsubmit=e=>{if(e.submitter&&e.submitter.value=='x')return;const o={};fs.forEach(f=>o[f[0]]=fm.elements[f[0]].value);ok(o)};
+const dl=document.getElementById('dl');
+if(dl)dl.onclick=()=>{if(dl.dataset.s){del();dlg.close()}else{dl.dataset.s=1;dl.textContent='Yakin hapus?'}};
+dlg.showModal()}
+const SUPABASE_URL='https://bxbyohauxmretqqmjkng.supabase.co',SUPABASE_KEY='sb_publishable_oOA7QAN0T5Dlm6fx78gE-Q_vfUJUBNn';
+const sb=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+const ROLE={owner:'Owner',admin:'Admin',tamu:'Tamu'};
+let ME=null;
+const msg=t=>{document.getElementById('msg').textContent=t};
+async function load(){
+try{const {data:k,error}=await sb.from('kitab').select('d,h').eq('id',1).single();if(error)throw error;D=k.d;H=Object.assign(H.slice(),k.h||[])}catch(e){msg('Gagal memuat data. Periksa URL dan key Supabase di index.html.')}
+ME=null;
+try{const {data:{session}}=await sb.auth.getSession();if(session){const {data:r}=await sb.rpc('my_role');ME={email:session.user.email,role:r||'tamu'}}}catch(e){}
+O=!!ME&&ME.role=='owner';A=!!ME&&ME.role!='tamu';render()}
+async function put(v,ok){render();const {data,error}=await sb.from('kitab').update(v).eq('id',1).select('id');if(error||!data||!data.length){msg(error?error.message:'Anda tidak punya izin untuk perubahan ini.');load()}else msg(ok)}
+const sh=()=>put({h:H},'Judul tersimpan.');
+const save=()=>put({d:D},'Perubahan tersimpan.');
+document.body.onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;e.preventDefault();const a=b.dataset.a,n=+b.dataset.n,i=+b.dataset.i;
+const P=[['t','Judul pasal'],['p','Poin (mis. 2–5)'],['q','Nomor pasal']],K=[['c','Kode (mis. 1.B)'],['a','Kejahatan'],['b','Keterangan'],['k','Tipe','k'],['m','Masa hukuman (mis. 6 bln, 2 tahun, seumur hidup)']];
+const row=(o,n,i)=>[o.a,o.b,o.k,/^\d+$/.test(o.m)?+o.m:o.m,o.c==cd(D[n][3]||n+1,[],i)?0:o.c];
+if(a=='eh')ask('Ubah judul',[['t','Judul'],['s','Subjudul'],['l','Keterangan'],['f','Keterangan tipe F'],['g','Keterangan tipe M']],{t:H[0],s:H[1],l:H[2],f:H[3],g:H[4]},o=>{H=[o.t,o.s,o.l,o.f,o.g];sh()});
+if(a=='np')ask('Tambah pasal',P,{q:D.length+1},o=>{D.push([o.t,o.p,[],o.q==D.length+1?0:o.q]);save()});
+if(a=='ep')ask('Ubah Pasal '+(D[n][3]||n+1),P,{t:D[n][0],p:D[n][1],q:D[n][3]||n+1},o=>{D[n][0]=o.t;D[n][1]=o.p;D[n][3]=o.q==n+1?0:o.q;save()},O?()=>{D.splice(n,1);save()}:0);
+if(a=='na')ask('Tambah ayat ke Pasal '+(D[n][3]||n+1),K,{k:'M',c:cd(D[n][3]||n+1,[],D[n][2].length)},o=>{D[n][2].push(row(o,n,D[n][2].length));save()});
+if(a=='ea'){const x=D[n][2][i];ask('Ubah '+cd(D[n][3]||n+1,x,i),K,{c:cd(D[n][3]||n+1,x,i),a:x[0],b:x[1],k:x[2],m:typeof x[3]=='number'?x[3]+' bln':x[3]},o=>{D[n][2][i]=row(o,n,i);save()},()=>{D[n][2].splice(i,1);save()})}};
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const rw=(t,...k)=>{const r=el('div',null,'rw');r.append(el('span',t),...k);return r};
+const mn=el('dialog');document.body.append(mn);
+document.body.insertAdjacentHTML('beforeend','<button class="b" id="mb" aria-label="Menu pengguna">\u2630</button>');
+document.getElementById('mb').onclick=()=>menu();
+async function menu(){
+mn.replaceChildren(el('h3','Menu pengguna'));
+if(!ME){
+const em=el('input'),pw=el('input'),er=el('p');em.type='email';em.placeholder='Email (mis. nama@gmail.com)';pw.type='password';pw.placeholder='Kata sandi (min. 6 karakter)';
+const go=p=>async()=>{er.textContent='';const e=em.value.trim(),w=pw.value;
+const r=p=='login'?await sb.auth.signInWithPassword({email:e,password:w}):await sb.auth.signUp({email:e,password:w,options:{emailRedirectTo:location.href.split('#')[0]}});
+if(r.error){er.textContent=r.error.message;return}
+if(p=='register'&&!r.data.session){er.textContent='Cek email Anda untuk konfirmasi, lalu klik Masuk.';return}
+await load();menu()};
+const a=el('button','Masuk','b p'),b=el('button','Daftar','b');a.onclick=go('login');b.onclick=go('register');
+const bx=el('div',null,'bt');bx.append(b,a);mn.append(em,pw,er,bx);
+}else{
+mn.append(el('p','Anda: '+ME.email+' \u2014 Peran: '+ROLE[ME.role]));
+const lo=el('button','Keluar','b');lo.onclick=async()=>{await sb.auth.signOut();await load();menu()};mn.append(lo);
+if(A){mn.append(el('h4','Daftar pengguna'));
+let us=[];try{us=(await sb.from('profiles').select('id,email,role').order('created_at',{ascending:false})).data||[]}catch(e){}
+us.forEach(u=>{let c;
+if(O&&u.role!='owner'){const s=el('select');['admin','tamu'].forEach(v=>{const o=el('option',ROLE[v]);o.value=v;s.append(o)});s.value=u.role;
+s.onchange=async()=>{const r=await sb.from('profiles').update({role:s.value}).eq('id',u.id).select('id');msg(r.error||!r.data.length?'Gagal mengubah peran.':'Peran diubah.')};c=[s]}
+else c=[el('b',ROLE[u.role])];
+mn.append(rw(u.email,...c))});
+if(!us.length)mn.append(el('p','Belum ada pengguna.'))}}
+const cl=el('button','Tutup','b');cl.onclick=()=>mn.close();const bt=el('div',null,'bt');bt.append(cl);mn.append(bt);if(!mn.open)mn.showModal()}
+document.getElementById('q').oninput=()=>render();
+render();load();
+</script></body></html>
